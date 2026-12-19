@@ -1,0 +1,47 @@
+name: my_project
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.13+14
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  app_links: ^7.2.2
+  archive: ^4.6.0
+  file_picker: ^13.3.0
+  file_saver: ^0.7.0
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^23.0.0
+  google_fonts: ^6.3.3
+  image_picker: ^1.2.4
+  mobile_scanner: ^7.4.2
+  package_info_plus: ^10.2.2
+  path_provider: ^2.1.6
+  pdf: ^3.13.1
+  printing: ^5.15.1
+  qr_flutter: ^4.1.0
+  shared_preferences: ^2.5.6
+  supabase_flutter: ^2.18.2
+  url_launcher: ^6.3.3
+  xml: ^7.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Шрифт IBM Plex Sans (лицензия SIL OFL, см. assets/fonts/OFL-IBMPlexSans.txt) — встроен в приложение, работает без интернета.
+  # Жирного в приложении нет: телефон — обычное начертание, ПК — Medium, чтобы текст не был тусклым
+  fonts:
+    - family: IBM Plex Sans
+      fonts:
+        - asset: assets/fonts/IBMPlexSans-Regular.ttf
+        - asset: assets/fonts/IBMPlexSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/IBMPlexSans-Italic.ttf
+          style: italic
